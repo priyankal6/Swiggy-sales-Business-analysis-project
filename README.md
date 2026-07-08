@@ -22,4 +22,4 @@ This dashboard answers the following business questions:
  -How can pricing and customer ratings be used to evaluate market performance?
 
 # Dashboard used
-<a href="https://github.com/priyankal6/Swiggy-sales-Buisness-analysis-project/commit/814d871f5b8c24dc894e62bc30b0ccc2020ba24f">View Dashboard</a>
+<a href="https://github.com/priyankal6/Swiggy-sales-Buisness-analysis-project/commit/814d871f5b8c24dc894e62bc30b0ccc2020ba24f">Dashboard</a>
